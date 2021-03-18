@@ -13,4 +13,4 @@ The current state of the system is fully operational with no problems. There are
 # Scrum Board
 ![](https://github.com/Smacias777/project2_/blob/master/wiki_images/Board%20%C2%B7%20Project2%20Board%20-%20Google%20Chrome%203_17_2021%2010_47_21%20PM.png)
 ![](https://github.com/Smacias777/project2_/blob/master/wiki_images/Board%20%C2%B7%20Project2%20Board%20-%20Google%20Chrome%203_17_2021%2010_46_32%20PM%20(2).png)
-**Megan Jen is anonomoususer135**
+**Megan Jen is anonymoususer135**
