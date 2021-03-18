@@ -1,6 +1,13 @@
 # State of System
-
+The current state of the system is fully operational with no problems. There are working images available in the "Working" page of this wiki as well as a video demonstrating the functionality of the system in the "Demonstration" page.
 
 # List of Classes
+* **GuiMain** - The GuiMain class is what makes the whole project run. It holds the main class which displays the GUI. Our GUI window is comprised of a scroll pane, five buttons with the various operations such as add, remove, update, search, and an exit button. There is also a panel with text fields to get user input for new entries or to update the entries. This class is also where we create a connection to our oracle databases, and perform our various operations to the table created in the database. To remove or update and item we use a Jlist to select items from our scrollable pane. As instructed in the guidelines of this project, when you remove/update a data entry, then it will also get removed/updated from the database. This goes for all the operations. Exit simply closes the program using 'System.exit()'. Add will connect to the database, and add entries to both the database and the GUI model. Through research we found that there are certain string commands, such as "DELETE FROM ADDRESSENTRYTABLE WHERE ID = " for removing, that are needed to get these buttons to actually make changes to the table in our database. These strings are then followed by different types of 'Statement' objects depending on the operation. Search uses a helper class, which will be described below, to display all the matching entries.
+
+* **SearchEntryList** - The SearchEntryList class is used as a helper class to iterate through the address entries, and then return the matching entries. We searched using last name. The class is only called in the Actionlistener for the 'Enter" button so when all entries with matching last names are found, a new window will pop up and display them.
+
+* **AddressBook** - We use the AddressBook class in this project to create an object of AddressBook named ‘book’ which we will then use to store and sort our address entries using the methods created within the AddressBook class. We then connect the object ‘book’ to our oracle database to read in address entries, and display them in our GUI scroll pane.
+
+* **AddressEntry** - The AddressEntry class is simply used for defining what an address entry should look like. We grab the constructors from this class which have the parameters that make up an address entry. This class is used in conjunction with the AddressBook class to establish a connection with the database.
 
 # Scrum Board
