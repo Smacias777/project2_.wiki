@@ -11,3 +11,4 @@ The current state of the system is fully operational with no problems. There are
 * **AddressEntry** - The AddressEntry class is simply used for defining what an address entry should look like. We grab the constructors from this class which have the parameters that make up an address entry. This class is used in conjunction with the AddressBook class to establish a connection with the database.
 
 # Scrum Board
+![](https://github.com/Smacias777/project2_/blob/master/wiki_images/Board%20%C2%B7%20Project2%20Board%20-%20Google%20Chrome%203_17_2021%2010_47_21%20PM.png)
